@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import pomodoro; print\\('语法检查通过'\\)\")"
+    ]
+  }
+}
